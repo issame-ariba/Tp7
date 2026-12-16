@@ -20,7 +20,6 @@ import pandas as pd
 from maintai.config import FEATURES, get_settings
 from maintai.data import load_data
 
-
 # Seuil de détection de dérive : 0.5 écart-type
 LIMIT = 0.5
 
